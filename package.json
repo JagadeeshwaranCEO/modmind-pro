@@ -1,0 +1,17 @@
+{
+  "name": "modmind-pro",
+  "version": "0.0.0",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "devvit playtest"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.24"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "type": "module",
+  "private": true,
+  "license": "BSD-3-Clause"
+}
